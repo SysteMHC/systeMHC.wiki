@@ -1,5 +1,8 @@
-Welcome to the systeMHC wiki!
+# Welcome to the systeMHC wiki!
 
-Start collecting information:
+
+## Related projects
+
+http://tools.immuneepitope.org/main/
 
 http://www.iedb.org/result_v3.php?cookie_id=af321f
