@@ -1,5 +1,7 @@
 # Welcome to the systeMHC wiki!
 
+![aboutSystemMHC](https://github.com/SysteMHC/systeMHC/blob/master/blobs/images/MainDiagram.jpg)
+
 ## Related projects
 
 [immuneepitope](http://tools.immuneepitope.org/main/)
