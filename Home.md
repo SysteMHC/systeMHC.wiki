@@ -1,5 +1,10 @@
 # Welcome to the systeMHC wiki!
 
+## Related projects:
+
+[applicake](https://github.com/applicake-tools)
+
+
 ![aboutSystemMHC](https://github.com/SysteMHC/systeMHC/blob/master/blobs/images/MainDiagram.jpg)
 
 ## Related projects
