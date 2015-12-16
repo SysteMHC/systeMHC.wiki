@@ -7,6 +7,7 @@
     git clone https://github.com/systemhc/systemhc
     git clone https://github.com/SysteMHC/SysteMHC_Binaries
     git clone https://github.com/SysteMHC/RnetMHC
+    git clone https://github.com/SysteMHC/SysteMHC_Data
     git clone https://github.com/applicake-tools/applicake
     git clone https://github.com/applicake-tools/toolscake
 
