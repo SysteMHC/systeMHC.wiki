@@ -1,10 +1,15 @@
 # Welcome to the systeMHC wiki!
 
-git clone https://github.com/systemhc/systemhc
-git clone https://github.com/SysteMHC/SysteMHC_Binaries
-git clone https://github.com/SysteMHC/RnetMHC
-git clone https://github.com/applicake-tools/applicake
-git clone https://github.com/applicake-tools/toolscake
+# getting all the required code
+
+    git clone https://github.com/systemhc/systemhc
+    git clone https://github.com/SysteMHC/SysteMHC_Binaries
+    git clone https://github.com/SysteMHC/RnetMHC
+    git clone https://github.com/applicake-tools/applicake
+    git clone https://github.com/applicake-tools/toolscake
+
+
+at a later stage we might use git [submodules](https://git-scm.com/book/en/v2/Git-Tools-Submodules)
 
 ## Related projects:
 
