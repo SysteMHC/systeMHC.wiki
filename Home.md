@@ -2,6 +2,8 @@
 
 # getting all the required code
 
+    sudo apt-get install git
+
     git clone https://github.com/systemhc/systemhc
     git clone https://github.com/SysteMHC/SysteMHC_Binaries
     git clone https://github.com/SysteMHC/RnetMHC
