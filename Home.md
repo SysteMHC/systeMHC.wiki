@@ -1,6 +1,22 @@
 # Welcome to the systeMHC wiki!
 
-# getting all the required code
+## Brief description of workflow:
+
+* 2-3 search engines :comet, myrimatch, (msgf+) for identification of MHC peptides
+* TPP - peptide prophet and iprophet for rescoring and fdr estimation
+* [netMHC3.4](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC) and [netMHCcons](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for verification and annotation of pepites
+* recomputation of fdr
+* spectrast for swath library creation
+
+The workflow is implemented using the [applicake plubming toolkiet](https://github.com/applicake-tools)
+
+Open questions : 
+* is visualization of results as described in the eLife paper essential?
+* how does the output of the workflow looks like:
+- metainformation about sample
+- annotation of the identified pepites
+
+## getting all the required code
 
     sudo apt-get install git
 
