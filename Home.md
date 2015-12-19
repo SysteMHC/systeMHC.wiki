@@ -8,7 +8,7 @@
 * recomputation of fdr
 * spectrast for swath library creation
 
-The workflow is implemented using the [applicake plubming toolkiet](https://github.com/applicake-tools)
+The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
 
 Open questions : 
 * is visualization of results as described in the eLife paper essential?
