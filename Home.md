@@ -13,8 +13,8 @@ The workflow is implemented using the [applicake plubming toolkiet](https://gith
 Open questions : 
 * is visualization of results as described in the eLife paper essential?
 * how does the output of the workflow looks like:
-- metainformation about sample
-- annotation of the identified pepites
+    - meta information about sample
+    - annotation of the identified pepites
 
 ## getting all the required code
 
