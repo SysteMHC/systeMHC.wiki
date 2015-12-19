@@ -3,10 +3,10 @@
 ## Brief description of workflow:
 
 * input are mzXML files from Pride which where analysed as part of the [eLife](http://elifesciences.org/content/early/2015/07/08/eLife.07661) paper.
-* 2-3 search engines :comet, myrimatch, (msgf+) for identification of MHC peptides
+* 2-3 search engines: comet, myrimatch, (msgf+) for identification of MHC peptides from centroided MS/MS data.
 * TPP - peptide prophet and iprophet for rescoring and fdr estimation
-* [netMHC3.4](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC) and/or [netMHCcons](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for verification and annotation of pepites
-* recomputation of fdr
+* [netMHC3.4](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHC) and/or [netMHCcons](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for verification and annotation of identified peptides
+* recomputation of the fdr for verified peptides
 * spectrast for swath library creation
 
 The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
