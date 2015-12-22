@@ -10,8 +10,8 @@
 * recomputation of the fdr for verified peptides
 * spectrast for swath library creation
 * Data visualization (heat map (see figure 2 in eLife) and distribution of predicted HLA binding affinities (see Figure 2—figure supplement 4 and Figure 2—figure supplement 5; other visualization tools are optional)
-* Create a R/Bioconductor package
-* Validation of R/Bioconductor package using a new HLA peptidomics dataset (Buffy samples acquired in Tübingen; data stored in OpenBis)
+* Create a R/Bioconductor package and/or an open source graphical user interface 
+* Validation using a new HLA peptidomics dataset (Buffy samples acquired in Tübingen; data stored in OpenBis)
 * Publication
 
 The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
