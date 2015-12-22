@@ -2,12 +2,14 @@
 
 ## Brief description of workflow:
 
-* input are mzXML files from Pride which where analysed as part of the [eLife](http://elifesciences.org/content/early/2015/07/08/eLife.07661) paper.
+* input are mzXML files from Pride which where analysed as part of the [eLife](http://elifesciences.org/content/early/2015/07/08/eLife.07661) paper. Priority = MHC class I peptides (not class II from Mtb mzXML files).
 * 2-3 search engines: comet, myrimatch, (msgf+) for identification of MHC peptides from centroided MS/MS data.
 * TPP - peptide prophet and iprophet for rescoring and fdr estimation
-* [netMHCcons](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for filtering/verification and annotation of identified peptides
+* [NetMHCcons 1.1](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for filtering/verification and annotation of identified peptides
 * recomputation of the fdr for verified peptides
 * spectrast for swath library creation
+* Data visualization (heat map and distribution of predicted HLA binding affinities similar to eLife paper; other visualization tools are welcome!)
+* Create a R/Bioconductor package for publication as an Application Note in Bioinformatics
 
 The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
 
