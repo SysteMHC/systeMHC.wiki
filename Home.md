@@ -8,16 +8,15 @@
 * [NetMHCcons 1.1](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for filtering/verification and annotation of identified peptides
 * recomputation of the fdr for verified peptides
 * spectrast for swath library creation
-* Data visualization (heat map and distribution of predicted HLA binding affinities similar to eLife paper; other visualization tools are welcome!)
+* Data visualization (heat map and distribution of predicted HLA binding affinities similar to eLife paper; other visualization tools are optional)
 * Create a R/Bioconductor package for publication as an Application Note in Bioinformatics
 
 The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
 
 Open questions : 
-* is visualization of results as described in the eLife paper essential?
 * how does the output of the workflow looks like:
     - meta information about sample
-    - annotation of the identified pepites
+    - annotation of the identified peptides
 
 ## getting all the required code
 
