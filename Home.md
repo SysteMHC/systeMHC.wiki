@@ -9,7 +9,7 @@
 * recomputation of the fdr for verified peptides
 * spectrast for swath library creation
 * Data visualization (heat map (see figure 2 in eLife) and distribution of predicted HLA binding affinities (see Figure 2—figure supplement 4 and Figure 2—figure supplement 5; other visualization tools are optional)
-* Create a R/Bioconductor package for publication as an Application Note in Bioinformatics
+* Create a R/Bioconductor package for publication
 
 The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
 
