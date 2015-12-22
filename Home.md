@@ -3,6 +3,7 @@
 ## Brief description of workflow:
 
 * input are mzXML files from Pride which where analysed as part of the [eLife](http://elifesciences.org/content/early/2015/07/08/eLife.07661) paper. Priority = MHC class I peptides (not class II from Mtb mzXML files).
+* Annotation of mzXML files including IEDB metadata
 * 2-3 search engines: comet, myrimatch, (msgf+) for identification of MHC peptides from centroided MS/MS data.
 * TPP - peptide prophet and iprophet for rescoring and fdr estimation
 * [NetMHCcons 1.1](http://www.cbs.dtu.dk/cgi-bin/nph-sw_request?netMHCcons) for filtering/verification and annotation of identified peptides
