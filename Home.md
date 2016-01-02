@@ -13,7 +13,7 @@
 * Create a R/Bioconductor package and/or an open source graphical user interface 
 * Validation using a new HLA peptidomics dataset (Buffy samples acquired in Tübingen; data stored in OpenBis)
 * Publication
-* Build the SysteMHC Atlas project (www.systemhcatlas.org)
+* Design and build the SysteMHC Atlas project (www.systemhcatlas.org)
 
 The workflow is implemented using the [applicake plumbing toolkiet](https://github.com/applicake-tools)
 
