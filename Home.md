@@ -22,6 +22,11 @@ Open questions :
     - meta information about sample
     - annotation of the identified peptides
 
+## Sample input and output
+
+* [sample input metadata](https://github.com/SysteMHC/systeMHC/blob/master/documentation/input_v2.txt)
+* [sample output](https://github.com/SysteMHC/systeMHC/blob/master/documentation/output_2.txt)
+
 ## getting all the required code
 
     sudo apt-get install git
