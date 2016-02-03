@@ -47,8 +47,13 @@ at a later stage we might use git [submodules](https://git-scm.com/book/en/v2/Gi
 
 ![aboutSystemMHC](https://github.com/SysteMHC/systeMHC/blob/master/blobs/images/MainDiagram.jpg)
 
+![dataRepresentation](https://github.com/SysteMHC/systeMHC/blob/master/blobs/images/NoteSysteMHC.png)
+
+
 ## Related projects
 
 [immuneepitope](http://tools.immuneepitope.org/main/)
 
 [iedb](http://www.iedb.org/result_v3.php?cookie_id=af321f)
+
+
