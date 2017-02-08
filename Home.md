@@ -27,6 +27,13 @@ Open questions:
 * [sample input metadata](https://github.com/SysteMHC/systeMHC/blob/master/documentation/input_v2.txt)
 * [sample output](https://github.com/SysteMHC/systeMHC/blob/master/documentation/output_2.txt)
 
+## install required python packages
+
+    pip install Uniprot
+    pip install lxml
+    pip install ruffus
+    pip install pandas
+
 ## getting all the required code
 
     sudo apt-get install git
