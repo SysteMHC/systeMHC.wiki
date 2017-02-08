@@ -34,16 +34,32 @@ Open questions:
     pip install ruffus
     pip install pandas
 
+
+
 ## getting all the required code
 
     sudo apt-get install git
 
+### Documentation
+    
     git clone https://github.com/systemhc/systemhc
-    git clone https://github.com/SysteMHC/SysteMHC_Binaries
-    git clone https://github.com/SysteMHC/SysteMHC_Data
+
+### Python packages
+
+    git clone https://github.com/systemhc/systemhccake
     git clone https://github.com/applicake-tools/applicake2
     git clone https://github.com/applicake-tools/searchcake
+
+### data and binary packages packages
+
+    git clone https://github.com/SysteMHC/SysteMHC_Binaries
+    git clone https://github.com/SysteMHC/SysteMHC_Data
     git clone https://github.com/applicake-tools/searchcake_binaries
+
+You can install those packages in develper mode by changing into the respective project directory and running
+
+pip install -e .
+
 
 To run the application first, change into the installation directory. On the systemhc server, it is ~/prog
 change into 
@@ -63,6 +79,9 @@ To run the workflow go to:
 /mnt/Systemhc/Data/version3
 python ~/prog/searchcake2/samples/pepidentWFapp.py
 ```
+
+
+
 
 ## Related projects:
 
