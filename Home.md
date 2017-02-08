@@ -34,9 +34,9 @@ Open questions:
     git clone https://github.com/systemhc/systemhc
     git clone https://github.com/SysteMHC/SysteMHC_Binaries
     git clone https://github.com/SysteMHC/SysteMHC_Data
-    git clone https://github.com/applicake-tools/applicake
-    git clone https://github.com/applicake-tools/toolscake
-
+    git clone https://github.com/applicake-tools/applicake2
+    git clone https://github.com/applicake-tools/searchcake
+    git clone https://github.com/applicake-tools/searchcake_binaries
 
 To run the application first, change into the installation directory. On the systemhc server, it is ~/prog
 change into 
