@@ -40,6 +40,11 @@ Open questions:
 
     sudo apt-get install git
 
+
+## Directory structure
+
+Create a folder `systemhc` in your home direktory. Change into it and checkout package. 
+
 ### Documentation
     
     git clone https://github.com/systemhc/systemhc
